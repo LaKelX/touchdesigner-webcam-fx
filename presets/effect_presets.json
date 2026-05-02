@@ -1,0 +1,317 @@
+{
+    "presets": {
+        "default": {
+            "description": "Clean webcam output - all effects bypassed",
+            "effects": {}
+        },
+
+        "dreamy": {
+            "description": "Soft, ethereal look with gentle waves",
+            "effects": {
+                "wave": {
+                    "enabled": true,
+                    "params": {
+                        "uAmplitude": 0.015,
+                        "uFrequency": 3.0,
+                        "uSpeed": 0.5,
+                        "uWaveType": 2
+                    }
+                },
+                "color_shift": {
+                    "enabled": true,
+                    "params": {
+                        "uSaturation": 0.8,
+                        "uVibrance": 0.3,
+                        "uBrightness": 0.1
+                    }
+                }
+            }
+        },
+
+        "retro_vhs": {
+            "description": "Vintage VHS tape look with scan lines and noise",
+            "effects": {
+                "scanlines": {
+                    "enabled": true,
+                    "params": {
+                        "uIntensity": 0.4,
+                        "uCount": 240.0,
+                        "uSpeed": 0.5,
+                        "uStyle": 0,
+                        "uFlicker": 0.08,
+                        "uVignette": 0.5
+                    }
+                },
+                "rgb_split": {
+                    "enabled": true,
+                    "params": {
+                        "uAmount": 0.008,
+                        "uAngle": 0.0,
+                        "uMode": 0
+                    }
+                },
+                "noise_glitch": {
+                    "enabled": true,
+                    "params": {
+                        "uNoiseAmount": 0.08,
+                        "uBlockGlitch": 0.05,
+                        "uLineGlitch": 0.1,
+                        "uColorGlitch": 0.05,
+                        "uGlitchSpeed": 8.0
+                    }
+                }
+            }
+        },
+
+        "cyberpunk": {
+            "description": "High contrast with glitchy RGB and neon colors",
+            "effects": {
+                "rgb_split": {
+                    "enabled": true,
+                    "params": {
+                        "uAmount": 0.02,
+                        "uAngle": 0.785,
+                        "uMode": 1
+                    }
+                },
+                "posterize": {
+                    "enabled": true,
+                    "params": {
+                        "uLevels": 8.0,
+                        "uMode": 1,
+                        "uContrast": 1.5,
+                        "uSaturation": 1.8
+                    }
+                },
+                "color_shift": {
+                    "enabled": true,
+                    "params": {
+                        "uHueShift": 0.15,
+                        "uSaturation": 1.5,
+                        "uContrast": 1.3
+                    }
+                }
+            }
+        },
+
+        "sketch": {
+            "description": "Pencil sketch artistic effect",
+            "effects": {
+                "edge_detect": {
+                    "enabled": true,
+                    "params": {
+                        "uThreshold": 0.15,
+                        "uThickness": 1.5,
+                        "uMode": 1,
+                        "uMix": 0.0
+                    }
+                }
+            }
+        },
+
+        "thermal_vision": {
+            "description": "Heat camera simulation",
+            "effects": {
+                "thermal": {
+                    "enabled": true,
+                    "params": {
+                        "uPalette": 0,
+                        "uContrast": 1.8,
+                        "uInvert": 0.0,
+                        "uNoise": 0.03,
+                        "uHotspots": 0.4
+                    }
+                }
+            }
+        },
+
+        "funhouse_mirror": {
+            "description": "Carnival mirror distortion effect",
+            "effects": {
+                "pinch": {
+                    "enabled": true,
+                    "params": {
+                        "uAmount": 0.6,
+                        "uRadius": 0.4,
+                        "uCenter": [0.3, 0.5]
+                    }
+                },
+                "stretch": {
+                    "enabled": true,
+                    "params": {
+                        "uStretchX": 0.3,
+                        "uStretchY": -0.2,
+                        "uFalloff": 0.8,
+                        "uMode": 1
+                    }
+                },
+                "wave": {
+                    "enabled": true,
+                    "params": {
+                        "uAmplitude": 0.02,
+                        "uFrequency": 8.0,
+                        "uSpeed": 2.0,
+                        "uWaveType": 0
+                    }
+                }
+            }
+        },
+
+        "psychedelic": {
+            "description": "Trippy swirling rainbow madness",
+            "effects": {
+                "swirl": {
+                    "enabled": true,
+                    "params": {
+                        "uAngle": 2.0,
+                        "uRadius": 0.8,
+                        "uCenter": [0.5, 0.5],
+                        "uAnimSpeed": 0.5
+                    }
+                },
+                "color_shift": {
+                    "enabled": true,
+                    "params": {
+                        "uHueShift": 0.0,
+                        "uSaturation": 2.0,
+                        "uVibrance": 1.0
+                    }
+                },
+                "posterize": {
+                    "enabled": true,
+                    "params": {
+                        "uLevels": 12.0,
+                        "uMode": 1,
+                        "uSaturation": 1.5
+                    }
+                }
+            }
+        },
+
+        "glitch_art": {
+            "description": "Aggressive digital corruption aesthetic",
+            "effects": {
+                "noise_glitch": {
+                    "enabled": true,
+                    "params": {
+                        "uNoiseAmount": 0.15,
+                        "uBlockGlitch": 0.6,
+                        "uLineGlitch": 0.4,
+                        "uColorGlitch": 0.5,
+                        "uGlitchSpeed": 15.0
+                    }
+                },
+                "rgb_split": {
+                    "enabled": true,
+                    "params": {
+                        "uAmount": 0.03,
+                        "uMode": 2
+                    }
+                },
+                "pixelate": {
+                    "enabled": true,
+                    "params": {
+                        "uPixelSize": 8.0,
+                        "uShape": 0
+                    }
+                }
+            }
+        },
+
+        "8bit_retro": {
+            "description": "Low resolution pixel art style",
+            "effects": {
+                "pixelate": {
+                    "enabled": true,
+                    "params": {
+                        "uPixelSize": 16.0,
+                        "uShape": 0,
+                        "uSmooth": 0.0
+                    }
+                },
+                "posterize": {
+                    "enabled": true,
+                    "params": {
+                        "uLevels": 4.0,
+                        "uMode": 0,
+                        "uContrast": 1.3,
+                        "uSaturation": 1.2
+                    }
+                }
+            }
+        },
+
+        "underwater": {
+            "description": "Submerged in water effect",
+            "effects": {
+                "wave": {
+                    "enabled": true,
+                    "params": {
+                        "uAmplitude": 0.02,
+                        "uFrequency": 6.0,
+                        "uSpeed": 1.5,
+                        "uWaveType": 2
+                    }
+                },
+                "color_shift": {
+                    "enabled": true,
+                    "params": {
+                        "uTemperature": -0.5,
+                        "uSaturation": 0.7,
+                        "uBrightness": -0.1
+                    }
+                }
+            }
+        },
+
+        "pop_art": {
+            "description": "Bold Warhol-inspired colors",
+            "effects": {
+                "posterize": {
+                    "enabled": true,
+                    "params": {
+                        "uLevels": 4.0,
+                        "uMode": 1,
+                        "uContrast": 1.8,
+                        "uSaturation": 2.0,
+                        "uTint": [1.0, 0.9, 0.8]
+                    }
+                },
+                "edge_detect": {
+                    "enabled": true,
+                    "params": {
+                        "uThreshold": 0.3,
+                        "uMode": 3,
+                        "uMix": 0.3
+                    }
+                }
+            }
+        }
+    },
+
+    "chains": {
+        "subtle_enhance": {
+            "description": "Subtle professional enhancement",
+            "order": ["color_shift"],
+            "settings": {
+                "color_shift": {
+                    "uVibrance": 0.2,
+                    "uContrast": 1.1,
+                    "uBrightness": 0.05
+                }
+            }
+        },
+
+        "full_chaos": {
+            "description": "Everything at once (performance heavy)",
+            "order": ["pinch", "wave", "swirl", "rgb_split", "noise_glitch", "posterize"],
+            "settings": {}
+        }
+    },
+
+    "metadata": {
+        "version": "1.0",
+        "created": "2024",
+        "author": "TouchDesigner Webcam FX Project"
+    }
+}
